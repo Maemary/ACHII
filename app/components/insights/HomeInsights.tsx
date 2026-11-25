@@ -5,11 +5,11 @@ import Button from "@/app/components/Button";
 
 
 const upcomingWebinar = {
-  tag: "Upcoming · WB0010 · October 2026",
-  title: "Antalya COP31: Wetin climate change really mean for your health?",
-  subtitle: "COP31 Conversations: The Road to COP31 — what COP is, what's at stake in Antalya, and Africa and Nigeria's climate-health priorities.",
-  date: "Saturday, 31 October 2026",
-  time: "6:00 PM – 7:30 PM WAT",
+  tag: "Upcoming · WB0011 · Final Webinar of 2026",
+  title: "ACHII Community Connect: End of Year Party",
+  subtitle: "Our final session of the year: celebrating twelve months of climate-health conversations with the ACHII community.",
+  date: "Saturday, 28 November 2026",
+  time: "7:00 PM WAT",
   platform: "Google Meet",
 };
 
@@ -96,10 +96,10 @@ export default function HomeInsights() {
               </Button>
             </div>
           </div>
-          <div className="relative w-full max-w-[450px] aspect-square xl:self-start xl:w-[350px] xl:flex-shrink-0 rounded-3xl overflow-hidden border border-white/10 xl:ml-auto">
+          <div className="relative w-full max-w-[450px] aspect-[4/5] xl:self-start xl:w-[350px] xl:flex-shrink-0 rounded-3xl overflow-hidden border border-white/10 xl:ml-auto">
             <Image
-              src="https://res.cloudinary.com/davuaeyxb/image/upload/v1792765648/achii/images/cop31-flyer-register.webp"
-              alt="Antalya COP31 webinar flyer — Which side your health dey for climate change? With Dr. Henrietta Ampofo and Queen Amazundiro, 31 October, 6:00 PM WAT on Google Meet"
+              src="https://res.cloudinary.com/davuaeyxb/image/upload/v1795614814/END_OF_YEAR_PARTY_050426_2_zgfwmd.png"
+              alt="ACHII Community Connect End of Year Party flyer — Saturday 28 November 2026, 7:00 PM on Google Meet"
               fill
               sizes="(max-width:1280px) 450px, 350px"
               className="object-cover"
