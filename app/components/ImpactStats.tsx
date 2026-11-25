@@ -2,7 +2,7 @@ const stats = [
   { value: "5", label: "Active Projects" },
   { value: "2753", label: "Students Trained" },
   { value: "75,363", label: "People reached via social media" },
-  { value: "170", label: "Webinar Attendees" },
+  { value: "233", label: "Webinar Attendees" },
   { value: "22", label: "Regional Champions" },
   { value: "15", label: "Countries Represented" },
 ];

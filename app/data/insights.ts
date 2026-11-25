@@ -319,7 +319,7 @@ export const items: Item[] = [
     image: "https://res.cloudinary.com/davuaeyxb/image/upload/v1784124037/achii/images/outreach-blue.jpg",
     reportHref: "/reports",
     takeaways: [
-      "170 webinar attendees across four countries.",
+      "233 webinar attendees across four countries.",
       "~70 students reached through in-person outreach.",
       "22 Regional Champions deployed across six zones.",
     ],

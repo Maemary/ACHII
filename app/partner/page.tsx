@@ -17,7 +17,7 @@ export const metadata = {
   alternates: { canonical: "/partner" },
 };
 
-//const stats = [["5", "Active Projects"], ["170", "Webinar Attendees"], ["22", "Regional Champions"], ["15", "Countries Reached"]];
+//const stats = [["5", "Active Projects"], ["233", "Webinar Attendees"], ["22", "Regional Champions"], ["15", "Countries Reached"]];
 
  export default function DonatePage({ searchParams }: { searchParams: { type?: string } }) {
 const initialFreq = searchParams?.type === "monthly" ? "monthly" : "once";
