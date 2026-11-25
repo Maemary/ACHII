@@ -7,10 +7,11 @@ import Button from "@/app/components/Button";
 const upcomingWebinar = {
   tag: "Upcoming · WB0011 · Final Webinar of 2026",
   title: "ACHII Community Connect: End of Year Party",
-  subtitle: "Our final session of the year: celebrating twelve months of climate-health conversations with the ACHII community.",
+  subtitle: "Roots and Horizons: Connecting the Voices Behind Climate Health Action. A virtual community and volunteer mixer, and our final session of the year.",
   date: "Saturday, 28 November 2026",
-  time: "7:00 PM WAT",
+  time: "7:00 PM WAT (60 minutes)",
   platform: "Google Meet",
+  rsvp: "https://forms.gle/onXGou5w1N6nZV816",
 };
 
 const pastWebinars = [
@@ -88,8 +89,8 @@ export default function HomeInsights() {
 </dl>
 
             <div className="mt-auto flex flex-wrap items-center gap-4">
-              <Button href="/reports#newsletter" variant="yellow">
-                Get Notified
+              <Button href={upcomingWebinar.rsvp} variant="yellow" external>
+                RSVP Now
               </Button>
               <Button href="/training" variant="outline-dark">
                 Learn More

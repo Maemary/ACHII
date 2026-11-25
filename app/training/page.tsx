@@ -19,7 +19,8 @@ export const metadata = {
 const eventDetails = [
   ["Date", "Saturday, 28 November 2026"],
   ["Time", "7:00 PM WAT"],
-  ["Platform", "Google Meet"],
+  ["Duration", "60 minutes"],
+  ["Platform", "Google Meet (link shared after you RSVP)"],
   ["Cost", "Free"],
 ];
 
@@ -84,7 +85,7 @@ export default function TrainingPage() {
                 ACHII Community Connect: End of Year Party
               </h2>
               <p className="font-body italic text-sub text-base mb-7">
-                Our final session of the year: celebrating twelve months of climate-health conversations with the ACHII community.
+                Roots and Horizons: Connecting the Voices Behind Climate Health Action. A virtual community and volunteer mixer, and our final session of the year.
               </p>
               <div className="relative w-full max-w-[420px] aspect-[4/5] rounded-2xl overflow-hidden mb-8">
                 <Image
@@ -97,19 +98,39 @@ export default function TrainingPage() {
               </div>
               <div className="space-y-4 mb-8">
                 <p className="font-body text-sub text-base leading-[1.75]">
-                 Since January 2026, ACHII has shown up every month with a new conversation on climate and health, from food systems and childhood development to heat, floods, mental health and COP31. To close out the year, we&apos;re bringing the whole community together for one last session of 2026.
+                 Behind every school outreach, research survey, webinar and post is a person. To close out 2026, we&apos;re putting faces, voices and lots of laughter to the people who power ACHII.
                  </p>
                 <p className="font-body text-sub text-base leading-[1.75]">
-                 Join us on Google Meet to celebrate the year, connect with fellow attendees, speakers and volunteers, and look ahead to what&apos;s next for ACHII in 2027.
+                 This is not a lecture, and nobody is taking notes. It&apos;s a high-energy hour for allies, volunteers and community members from across cities and countries to connect and celebrate.
                  </p>
+              </div>
+              <div className="mb-8">
+                <p className="font-header font-semibold text-strong text-sm mb-2">What&apos;s waiting for you</p>
+                <ul className="font-body text-sub text-sm leading-[1.7] list-disc pl-5 space-y-1">
+                  <li>Music, good vibes and a chat waterfall check-in to see who joined and from where.</li>
+                  <li>Rapid-fire &ldquo;This or That&rdquo; with a climate-health twist.</li>
+                  <li>Impact highlights and shoutouts for standout contributors across every team.</li>
+                  <li>The 60-Second Scavenger Hunt.</li>
+                  <li>Live climate-health trivia and Two Truths and a Lie.</li>
+                  <li>A big group photo and the launch of the ACHII Community Directory, so you can network, mentor and collaborate long after the call ends.</li>
+                </ul>
+              </div>
+              <div className="mb-8">
+                <p className="font-header font-semibold text-strong text-sm mb-2">For the scavenger hunt, keep these close by</p>
+                <ul className="font-body text-sub text-sm leading-[1.7] list-disc pl-5 space-y-1">
+                  <li>Something green.</li>
+                  <li>An eco-friendly everyday item.</li>
+                  <li>Something that represents your city.</li>
+                </ul>
+                <p className="font-body text-sub text-sm leading-[1.7] mt-2">Come with your camera on and your best energy.</p>
               </div>
               <div className="mb-8">
                 <p className="font-header font-semibold text-strong text-sm mb-2">Who should attend</p>
                 <p className="font-body text-sub text-sm leading-[1.7]">
-                 Everyone who has joined an ACHII webinar this year, our speakers, volunteers and partners, and anyone curious about the ACHII community across Africa.
+                 Anyone who has attended an ACHII webinar, cheered us on as an ally, or volunteered with us at any point this year. This celebration is as much yours as it is ours.
                 </p>
               </div>
-              <Button href="/reports#newsletter" variant="outline-dark">Get Notified</Button>
+              <Button href="https://forms.gle/onXGou5w1N6nZV816" variant="outline-dark" external>RSVP Now</Button>
             </div>
 
             {/* Event details sidebar */}
@@ -130,7 +151,7 @@ export default function TrainingPage() {
                   <p className="font-body text-xs text-white/50 uppercase tracking-wide mb-2">Hosted by</p>
                   <p className="font-body text-white text-sm">The ACHII Community</p>
                 </div>
-                <Button href="/reports#newsletter" variant="yellow" className="w-full">Get Notified</Button>
+                <Button href="https://forms.gle/onXGou5w1N6nZV816" variant="yellow" className="w-full" external>RSVP Now</Button>
               </div>
             </aside>
           </div>
