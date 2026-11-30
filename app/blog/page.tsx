@@ -13,14 +13,14 @@ export const metadata = {
   alternates: { canonical: "/blog" },
 };
 
-// Featured post first, then newest first. The first post anchors the bento grid, the next two
-// sit beside it, and everything after that goes in the Recent Posts list.
+// Featured post first, then newest first. The first post gets the big cover card, posts marked
+// `highlight` sit beside it, and everything else goes in the "From the Archive" list below.
 const posts = [...blogPosts].sort(
   (a, b) => Number(!!b.featured) - Number(!!a.featured) || b.publishedAt.localeCompare(a.publishedAt),
 );
 const [coverPost, ...rest] = posts;
-const sidePosts = rest.slice(0, 2);
-const recentPosts = rest.slice(2);
+const sidePosts = rest.filter((p) => p.highlight).slice(0, 2);
+const archivePosts = rest.filter((p) => !sidePosts.includes(p));
 
 const categoryStyles: Record<string, string> = {
   "Field Notes": "bg-primary-dark text-white",
@@ -293,16 +293,22 @@ export default function BlogPage() {
         </section>
       </div>
 
-      {/* Recent Posts — magazine index */}
-      {recentPosts.length > 0 && (
+      {/* From the Archive — every earlier post */}
+      {archivePosts.length > 0 && (
         <div data-nav-theme="dark">
           <section className="relative overflow-hidden bg-primary-dark py-20 lg:py-[120px]">
             <div className="pointer-events-none absolute top-0 left-1/4 w-[380px] h-[380px] rounded-full bg-primary-base/40 blur-3xl" />
             <div className="pointer-events-none absolute bottom-0 right-0 w-[420px] h-[420px] rounded-full bg-yellow/15 blur-3xl" />
             <div className="container-site relative">
-              <SectionHeader light eyebrow="Recent Posts" title="Latest from the blog." className="mb-8" />
+              <SectionHeader
+                light
+                eyebrow="From the Archive"
+                title="Earlier reads."
+                intro="Catch up on the pieces that came before."
+                className="mb-8"
+              />
               <div className="divide-y divide-white/10">
-                {recentPosts.map((post, i) => (
+                {archivePosts.map((post, i) => (
                   <ListRow key={post.slug} post={post} variant={i + 1} />
                 ))}
               </div>

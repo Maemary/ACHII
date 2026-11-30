@@ -12,6 +12,7 @@ export type BlogPost = {
   readTime: string;
   body: string[]; // one entry per paragraph (or stanza, for poems — lines separated by "\n")
   featured?: boolean; // pins the post to the /blog cover card regardless of date
+  highlight?: boolean; // pins the post to the small card beside the cover (otherwise it goes in the archive)
 };
 
 export const blogPosts: BlogPost[] = [
@@ -31,6 +32,7 @@ export const blogPosts: BlogPost[] = [
       "Precious Kosomolate, popularly known as \"The Global Cosmolate,\" is a visionary Nigerian science communicator and first-class graduate of Adekunle Ajasin University who operates at the vital intersection of environmental health and creative advocacy. Driven by a deep interest in molecular biology and the One Health framework, she uses her platform, The One Health Diaries, to creatively demystify the links between human, animal, and planetary health. Through Project Typhoid Free Nigeria, Precious merges physical activism, such as community cleanups, with strategic health education on sanitation and hand hygiene to tackle waterborne diseases influenced by climate change. As a STEM mentor and environmentalist, she inspires a new generation to view scientific innovation as a creative tool for ecological resilience, proving that protecting our shared environment is the most effective way to ensure a healthy and sustainable future for all.",
     publishedAt: "2026-11-30",
     readTime: "5 min read",
+    featured: true,
     body: [
       "I almost removed someone’s nine-month head, and you want to know what happened. Sit up.",
       "During one of my happy, jolly plogging sessions with my Plogging community (plogging simply means jogging while picking up trash), I picked up dirt from an area and placed it in our trash bag. Only for one man, in a petty boy’s act, to throw a plastic bottle on the floor I had just cleaned. Eii, my head wan blow. I wasn’t angry simply because he saw me as a “jobless fellow picking up trash,” I was angry because how could a grown man behave that foolishly?",
@@ -56,6 +58,7 @@ export const blogPosts: BlogPost[] = [
     author: "George Wushi Deborah",
     publishedAt: "2026-10-27",
     readTime: "2 min read",
+    highlight: true,
     body: [
       "An invisible fire that we cannot see,\nCreeps through the rafters of sky and of sea.\nIt holds not the flicker, the smoke, or the glare,\nBut a silent, sharp hunger that lingers in air.\nWe talk of the carbon, the black clouds of coal,\nWhile this ghost in the shadows consumes the whole.",
       "The pipelines are leaking, the meadows are deep,\nWith promises broken while the policy sleeps.\nThe venting of riches, of fuel turned to waste,\nA poison we're breathing with sickening haste.\nIt's a thief in the system, a hole in the plan,\nSlipping right through the tight grip of man.",
@@ -75,7 +78,6 @@ export const blogPosts: BlogPost[] = [
       "Dr Bridget Pemphero Useni is a 26-year-old Intern Medical Officer passionate about the intersection of health, community, and climate. She balances her clinical work with a deep love for reading and writing, especially reflective pieces and social commentary. Her interests span climate change and health, as well as sexual and reproductive health—areas she hopes to influence through both medicine and storytelling. When she’s not in the hospital or writing, she enjoys staying active, often exploring the outdoors through walking and hiking.",
     publishedAt: "2026-10-23",
     readTime: "4 min read",
-    featured: true,
     body: [
       "Being a small NGO battling climate change can often feel like stepping into the shoes of David facing Goliath. The systems we challenge are enormous—global corporations, entrenched interests, centuries-old power structures. Yet what drives us is not size, but conviction. We are a passionate group of people who believe deeply in our cause, and we understand that this fight is not optional. Climate change is real, it is present, and it is reshaping life across the continent we call home.",
       "Despite what Big Oil and its defenders claim, Africa is among the most affected regions in the world. Rising temperatures, erratic rains, failed harvests, floods, cyclones—our landscapes feel the pressure long before the boardrooms of the polluters do. And the irony remains painful: we contribute the least to the global carbon footprint, yet we pay the highest price.",
