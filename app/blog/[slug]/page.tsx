@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import Button from "@/app/components/Button";
+import { socialIcons } from "@/lib/socialIcons";
 import { blogPosts, getPost, formatPostDate } from "@/app/data/blogPosts";
 
 type Props = { params: { slug: string } };
@@ -119,6 +120,24 @@ export default function BlogPostPage({ params }: Props) {
                 <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-primary-base mb-2">About the author</p>
                 <p className="font-header font-semibold text-strong text-lg mb-2">{post.author}</p>
                 <p className="font-body text-sub text-sm leading-[1.75]">{post.authorBio}</p>
+                {post.links && post.links.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {post.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${post.author} on ${l.label}`}
+                        className="w-9 h-9 rounded-full bg-primary-base text-white flex items-center justify-center hover:bg-primary-dark transition-colors"
+                      >
+                        <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+                          <path d={socialIcons[l.icon]} />
+                        </svg>
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             </aside>
             )}
