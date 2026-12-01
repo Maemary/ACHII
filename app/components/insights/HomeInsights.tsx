@@ -1,20 +1,14 @@
 import Link from "next/link";
-import Image from "next/image";
 import Button from "@/app/components/Button";
 
 
 
-const upcomingWebinar = {
-  tag: "Upcoming · WB0011 · Final Webinar of 2026",
-  title: "ACHII Community Connect: End of Year Party",
-  subtitle: "Roots and Horizons: Connecting the Voices Behind Climate Health Action. A virtual community and volunteer mixer, and our final session of the year.",
-  date: "Saturday, 28 November 2026",
-  time: "7:00 PM WAT (60 minutes)",
-  platform: "Google Meet",
-  rsvp: "https://forms.gle/onXGou5w1N6nZV816",
-};
-
 const pastWebinars = [
+  {
+    tag: "WB0011 · November 2026",
+    title: "ACHII Community Connect: End of Year Party",
+    href: "https://drive.google.com/file/d/1Ae55R6H3qLA4PuArFKj8Fz90P6Z9vrtu/view",
+  },
   {
     tag: "WB0008 · August 2026",
     title: "ACHII @ 1 Anniversary: Youth Advocacy in Climate & Health",
@@ -24,11 +18,6 @@ const pastWebinars = [
     tag: "WB0007 · July 2026",
     title: "Cities Underwater: Decoding the 2026 Flood Crisis and How Youth Can Build Climate Resilience",
     href: "https://drive.google.com/file/d/1lcunRQwyVIZD7biVXyG0iT0hicwp_Gr5/view?usp=drive_open",
-  },
-  {
-    tag: "WB0006 · June 2026",
-    title: "Voices From The Margins: Protecting Women, Elderly, and Low-Income Communities in Africa's Climate Crisis",
-    href: "https://drive.google.com/file/d/1Nx83XjR80r_uxHcLcNWyQDOJIoQBPEyz/view",
   },
 ];
 
@@ -60,52 +49,22 @@ export default function HomeInsights() {
         </div>
 
         <div className="grid lg:grid-cols-3 gap-6">
-          {/* Upcoming webinar announcement */}
-          <div className="flex flex-col xl:flex-row gap-8 lg:col-span-2 rounded-3xl overflow-hidden bg-primary-base p-8 lg:p-10">
-          <div className=" flex flex-1 flex-col">
+          {/* Upcoming webinars — placeholder until the next session is announced */}
+          <div className="flex flex-col justify-center lg:col-span-2 rounded-3xl overflow-hidden bg-primary-base p-8 lg:p-10 min-h-[320px]">
             <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-yellow mb-5">
-              {upcomingWebinar.tag}
+              Upcoming Webinars
             </p>
             <h3 className="font-header font-semibold text-white text-2xl lg:text-[32px] leading-tight tracking-[-0.01em] mb-3">
-              {upcomingWebinar.title}
+              New sessions coming soon.
             </h3>
-            <p className="font-body italic text-white/70 text-base mb-6 max-w-xl">
-              {upcomingWebinar.subtitle}
+            <p className="font-body text-white/70 text-base mb-8 max-w-xl">
+              Details for our upcoming webinars will be shared here once they&apos;re confirmed. Until then, catch up on our latest recordings.
             </p>
-
-           <dl className="grid grid-cols-3 sm:grid-rows-3 sm:grid-cols-none gap-4 sm:gap-8 mb-8 max-w-xl">
-  <div>
-    <dt className="font-body text-xs text-white/50 uppercase tracking-wide mb-1">Date</dt>
-    <dd className="font-body text-white text-sm">{upcomingWebinar.date}</dd>
-  </div>
-  <div>
-    <dt className="font-body text-xs text-white/50 uppercase tracking-wide mb-1">Time</dt>
-    <dd className="font-body text-white text-sm">{upcomingWebinar.time}</dd>
-  </div>
-  <div>
-    <dt className="font-body text-xs text-white/50 uppercase tracking-wide mb-1">Platform</dt>
-    <dd className="font-body text-white text-sm">{upcomingWebinar.platform}</dd>
-  </div>
-</dl>
-
-            <div className="mt-auto flex flex-wrap items-center gap-4">
-              <Button href={upcomingWebinar.rsvp} variant="yellow" external>
-                RSVP Now
-              </Button>
-              <Button href="/training" variant="outline-dark">
-                Learn More
+            <div className="flex flex-wrap items-center gap-4">
+              <Button href="/training" variant="yellow">
+                Watch Past Webinars
               </Button>
             </div>
-          </div>
-          <div className="relative w-full max-w-[450px] aspect-[4/5] xl:self-start xl:w-[350px] xl:flex-shrink-0 rounded-3xl overflow-hidden border border-white/10 xl:ml-auto">
-            <Image
-              src="https://res.cloudinary.com/davuaeyxb/image/upload/v1795614814/END_OF_YEAR_PARTY_050426_2_zgfwmd.png"
-              alt="ACHII Community Connect End of Year Party flyer — Saturday 28 November 2026, 7:00 PM on Google Meet"
-              fill
-              sizes="(max-width:1280px) 450px, 350px"
-              className="object-cover"
-            />
-          </div>
           </div>
 
           {/* Past webinar recordings */}
