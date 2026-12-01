@@ -77,7 +77,7 @@ export default function TrainingPage() {
               <h2 className="font-header font-semibold text-white text-2xl lg:text-[32px] leading-tight tracking-[-0.01em] mb-4">
                 New sessions coming soon.
               </h2>
-              <p className="font-body text-white/70 text-base leading-[1.75] mb-8 max-w-2xl">
+              <p className="font-body text-white/70 text-base leading-[1.75] mb-8">
                 Details for our upcoming webinars will be shared here once they&apos;re confirmed. In the meantime, catch up on past sessions below, or join as an ally to hear about the next one first.
               </p>
               <Button href="/get-involved" variant="yellow">Join as an Ally</Button>
