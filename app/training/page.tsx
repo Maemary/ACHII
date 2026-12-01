@@ -48,7 +48,7 @@ export default function TrainingPage() {
   imageContent={<WebinarSlide />}
   imageAlt="An ACHII facilitator addressing students at a school outreach"
   card={{ title: "Next Webinar", sub: "Details coming soon" }}
-  stat={{ value: "10", label: "Past webinars · free recordings" }}
+  stat={{ value: "12", label: "Past webinars · free recordings" }}
   sideContent={
     <div>
       <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-yellow mb-4">
@@ -72,7 +72,7 @@ export default function TrainingPage() {
       <div data-nav-theme="light">
         <section className="bg-white py-20 lg:py-[120px]">
           <div className="container-site">
-            <div className="rounded-3xl bg-primary-dark p-9 lg:p-14 max-w-4xl">
+            <div className="rounded-3xl bg-primary-dark p-9 lg:p-14">
               <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-yellow mb-4">Upcoming Webinars</p>
               <h2 className="font-header font-semibold text-white text-2xl lg:text-[32px] leading-tight tracking-[-0.01em] mb-4">
                 New sessions coming soon.
