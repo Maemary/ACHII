@@ -10,14 +10,14 @@ const pastWebinars = [
     href: "https://drive.google.com/file/d/1Ae55R6H3qLA4PuArFKj8Fz90P6Z9vrtu/view",
   },
   {
+    tag: "WB0010 · October 2026",
+    title: "Antalya COP31: Wetin climate change really mean for your health?",
+    href: "https://drive.google.com/file/d/1b_nCKW57uZ8XXlWMYGIbkK4tIMyGvB71/view?usp=drive_open",
+  },
+  {
     tag: "WB0008 · August 2026",
     title: "ACHII @ 1 Anniversary: Youth Advocacy in Climate & Health",
     href: "https://drive.google.com/file/d/1uiMsCxSR-cakXitJHJiHvC037p4uAHAy/view",
-  },
-  {
-    tag: "WB0007 · July 2026",
-    title: "Cities Underwater: Decoding the 2026 Flood Crisis and How Youth Can Build Climate Resilience",
-    href: "https://drive.google.com/file/d/1lcunRQwyVIZD7biVXyG0iT0hicwp_Gr5/view?usp=drive_open",
   },
 ];
 
