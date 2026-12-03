@@ -10,54 +10,12 @@ export type BlogPost = {
   links?: AuthorLink[]; // author's socials, shown in the "About the author" box
   publishedAt: string; // ISO date
   readTime: string;
-  body: string[]; // one entry per paragraph (or stanza, for poems — lines separated by "\n"); start an entry with "## " for a section heading
-  references?: string[]; // shown as a numbered list at the end of the article
+  body: string[]; // one entry per paragraph (or stanza, for poems — lines separated by "\n")
   featured?: boolean; // pins the post to the /blog cover card regardless of date
   highlight?: boolean; // pins the post to the small card beside the cover (otherwise it goes in the archive)
 };
 
 export const blogPosts: BlogPost[] = [
-  {
-    slug: "from-dust-to-dignity",
-    title: "From Dust to Dignity: How Land Restoration is Transforming Health and Resilience in Northern Nigeria",
-    excerpt:
-      "This article brings to light how environmental degradation in dryland communities is not just an ecological crisis but a lived public health challenge affecting livelihoods, nutrition and dignity. Drawing from community-led restoration efforts in Northern Nigeria, it offers grounded, scalable insights on how restoring ecosystems can directly improve health outcomes and build climate resilience.",
-    category: "Article",
-    author: "Ibrahim Inusa",
-    authorBio:
-      "Ibrahim Inusa is a climate and environmental activist and Founder of Nature Conservation Advocates for Climate Initiative (NCACI). His work focuses on land restoration, community resilience and addressing the intersection of climate change, livelihoods and public health in Northern Nigeria. He leads grassroots initiatives that empower vulnerable communities with practical solutions for environmental sustainability and economic independence. Ibrahim is passionate about advancing locally driven climate solutions and amplifying African voices in global climate and health conversations.",
-    publishedAt: "2026-12-03",
-    readTime: "4 min read",
-    featured: true,
-    body: [
-      "## Abstract",
-      "Across Northern Nigeria’s dryland communities, environmental degradation is no longer just an ecological concern—it is a growing public health crisis. Desertification, soil infertility and prolonged droughts are undermining food systems, reducing household incomes and exposing vulnerable populations to malnutrition, respiratory illnesses and water-related diseases. These interconnected challenges highlight the urgent need to rethink climate response through a health-centered lens.",
-      "This article draws on emerging community-led restoration efforts in Machina, Yobe State, to illustrate how restoring degraded landscapes can directly improve human well-being. As vegetation disappears and arable land shrinks, families face declining crop yields, increased dust exposure and reduced access to clean water. These conditions disproportionately affect children and women, deepening health inequalities in already fragile settings.",
-      "However, local restoration initiatives focused on land rehabilitation, sustainable land management and community engagement are beginning to reverse this trend. By restoring soil fertility, improving vegetation cover and promoting climate-resilient livelihoods, these efforts contribute not only to environmental recovery but also to improved nutrition, reduced disease risk and stronger community resilience.",
-      "The article argues that integrating land restoration into climate and health strategies is essential for building sustainable futures in dryland regions. It calls for policymakers, development actors and health practitioners to recognize community-driven restoration as a critical pathway for addressing the dual crises of environmental degradation and public health in Africa.",
-      "## Introduction: When the Land Fails, Health Follows",
-      "In the drylands of Northern Nigeria, the signs of environmental decline are visible in the cracked earth, thinning vegetation and advancing desert margins. But beyond these physical changes lies a quieter crisis - one that affects human health, dignity and survival.",
-      "For many rural communities, land is life. When land degrades, the consequences ripple through daily living, affecting food, income and stability.",
-      "## The Climate–Health Connection in Dryland Communities",
-      "Environmental degradation in dryland regions is deeply intertwined with health outcomes. Declining soil fertility reduces nutrition, while dust exposure contributes to respiratory issues and water scarcity increases disease risk.",
-      "## A Community at the Frontlines: Machina",
-      "Machina reflects broader dryland struggles, but also resilience. Community-led restoration efforts are emerging to rebuild degraded land through soil restoration, vegetation recovery and sustainable practices.",
-      "## Restoration as a Health Intervention",
-      "Restoring land improves food systems, air quality and water retention. These changes directly reduce malnutrition and disease risk, making restoration a preventive health strategy.",
-      "## Building Resilience Through Local Action",
-      "Community-driven restoration strengthens long-term resilience by equipping people with skills, creating livelihoods, and engaging youth as agents of change.",
-      "## Policy Implications",
-      "Climate and health systems must be integrated. Land restoration should be recognized as a core public health and development strategy.",
-      "## Conclusion",
-      "Dryland communities face severe challenges but also offer lessons in resilience. Restoration connects environmental recovery with human well-being and offers scalable solutions for Africa’s climate-health future.",
-    ],
-    references: [
-      "IPCC. (2022). Climate Change 2022: Impacts, Adaptation and Vulnerability.",
-      "World Health Organization. (2023). Climate change and health.",
-      "UNEP. (2022). Spreading like Wildfire: The Rising Threat of Extraordinary Landscape Fires.",
-      "FAO. (2021). The State of the World’s Land and Water Resources for Food and Agriculture.",
-    ],
-  },
   {
     slug: "our-messed-mentality-towards-the-environment",
     title: "Our Messed Mentality Towards the Environment",
@@ -74,6 +32,7 @@ export const blogPosts: BlogPost[] = [
       "Precious Kosomolate, popularly known as \"The Global Cosmolate,\" is a visionary Nigerian science communicator and first-class graduate of Adekunle Ajasin University who operates at the vital intersection of environmental health and creative advocacy. Driven by a deep interest in molecular biology and the One Health framework, she uses her platform, The One Health Diaries, to creatively demystify the links between human, animal, and planetary health. Through Project Typhoid Free Nigeria, Precious merges physical activism, such as community cleanups, with strategic health education on sanitation and hand hygiene to tackle waterborne diseases influenced by climate change. As a STEM mentor and environmentalist, she inspires a new generation to view scientific innovation as a creative tool for ecological resilience, proving that protecting our shared environment is the most effective way to ensure a healthy and sustainable future for all.",
     publishedAt: "2026-11-30",
     readTime: "5 min read",
+    featured: true,
     body: [
       "I almost removed someone’s nine-month head, and you want to know what happened. Sit up.",
       "During one of my happy, jolly plogging sessions with my Plogging community (plogging simply means jogging while picking up trash), I picked up dirt from an area and placed it in our trash bag. Only for one man, in a petty boy’s act, to throw a plastic bottle on the floor I had just cleaned. Eii, my head wan blow. I wasn’t angry simply because he saw me as a “jobless fellow picking up trash,” I was angry because how could a grown man behave that foolishly?",
@@ -142,7 +101,15 @@ export type UpcomingPost = {
 };
 
 // Shown in the "Coming soon" tile on /blog until the piece is published.
-export const upcomingPosts: UpcomingPost[] = [];
+export const upcomingPosts: UpcomingPost[] = [
+  {
+    title: "From Dust to Dignity: How Land Restoration is Transforming Health and Resilience in Northern Nigeria",
+    author: "Ibrahim Inusa",
+    authorBio:
+      "Ibrahim Inusa is a climate and environmental activist and Founder of Nature Conservation Advocates for Climate Initiative (NCACI). His work focuses on land restoration, community resilience and addressing the intersection of climate change, livelihoods and public health in Northern Nigeria. He leads grassroots initiatives that empower vulnerable communities with practical solutions for environmental sustainability and economic independence. Ibrahim is passionate about advancing locally driven climate solutions and amplifying African voices in global climate and health conversations.",
+    links: [],
+  },
+];
 
 export function getPost(slug: string) {
   return blogPosts.find((p) => p.slug === slug);
