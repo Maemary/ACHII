@@ -43,6 +43,8 @@ export default function BlogPostPage({ params }: Props) {
   const post = getPost(params.slug);
   if (!post) notFound();
   const isPoem = post.category === "Poem";
+  // The drop cap goes on the first real paragraph, skipping any section heading before it.
+  const firstParagraph = post.body.findIndex((para) => !para.startsWith("## "));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -94,17 +96,38 @@ export default function BlogPostPage({ params }: Props) {
         <article className="bg-white py-16 lg:py-24">
           <div className="container-site max-w-3xl">
             <div className={isPoem ? "space-y-8" : "space-y-6"}>
-              {post.body.map((para, i) => (
-                <p
-                  key={i}
-                  className={`font-body text-strong/85 text-base md:text-[17px] leading-[1.85] ${
-                    isPoem ? "whitespace-pre-line" : i === 0 ? "first-letter:font-header first-letter:font-semibold first-letter:text-primary-base first-letter:text-5xl first-letter:float-left first-letter:mr-2 first-letter:leading-[0.9]" : ""
-                  }`}
-                >
-                  {para}
-                </p>
-              ))}
+              {post.body.map((para, i) =>
+                // "## " at the start of an entry makes it a section heading
+                para.startsWith("## ") ? (
+                  <h2
+                    key={i}
+                    className="font-header font-semibold text-strong text-xl md:text-2xl leading-snug tracking-[-0.01em] pt-6"
+                  >
+                    {para.slice(3)}
+                  </h2>
+                ) : (
+                  <p
+                    key={i}
+                    className={`font-body text-strong/85 text-base md:text-[17px] leading-[1.85] ${
+                      isPoem ? "whitespace-pre-line" : i === firstParagraph ? "first-letter:font-header first-letter:font-semibold first-letter:text-primary-base first-letter:text-5xl first-letter:float-left first-letter:mr-2 first-letter:leading-[0.9]" : ""
+                    }`}
+                  >
+                    {para}
+                  </p>
+                ),
+              )}
             </div>
+
+            {post.references && post.references.length > 0 && (
+              <section className="mt-12 border-t border-stroke-soft pt-8">
+                <h2 className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-primary-base mb-4">References</h2>
+                <ol className="list-decimal pl-5 space-y-2 font-body text-sub text-sm leading-[1.7]">
+                  {post.references.map((ref) => (
+                    <li key={ref}>{ref}</li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             {isPoem && (
               <p className="mt-10 font-body italic text-sub text-base">— {post.author}</p>
