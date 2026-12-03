@@ -293,30 +293,6 @@ export default function BlogPage() {
         </section>
       </div>
 
-      {/* From the Archive — every earlier post */}
-      {archivePosts.length > 0 && (
-        <div data-nav-theme="dark">
-          <section className="relative overflow-hidden bg-primary-dark py-20 lg:py-[120px]">
-            <div className="pointer-events-none absolute top-0 left-1/4 w-[380px] h-[380px] rounded-full bg-primary-base/40 blur-3xl" />
-            <div className="pointer-events-none absolute bottom-0 right-0 w-[420px] h-[420px] rounded-full bg-yellow/15 blur-3xl" />
-            <div className="container-site relative">
-              <SectionHeader
-                light
-                eyebrow="From the Archive"
-                title="Earlier reads."
-                intro="Catch up on the pieces that came before."
-                className="mb-8"
-              />
-              <div className="divide-y divide-white/10">
-                {archivePosts.map((post, i) => (
-                  <ListRow key={post.slug} post={post} variant={i + 1} />
-                ))}
-              </div>
-            </div>
-          </section>
-        </div>
-      )}
-
       {/* Coming soon — pieces announced but not yet published */}
       {upcomingPosts.length > 0 && (
         <div data-nav-theme="dark">
@@ -334,6 +310,30 @@ export default function BlogPage() {
               <div className="grid grid-cols-1 gap-6">
                 {upcomingPosts.map((post) => (
                   <ComingSoonCard key={post.title} post={post} />
+                ))}
+              </div>
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* From the Archive — every earlier post */}
+      {archivePosts.length > 0 && (
+        <div data-nav-theme="dark">
+          <section className="relative overflow-hidden bg-primary-dark py-20 lg:py-[120px]">
+            <div className="pointer-events-none absolute top-0 left-1/4 w-[380px] h-[380px] rounded-full bg-primary-base/40 blur-3xl" />
+            <div className="pointer-events-none absolute bottom-0 right-0 w-[420px] h-[420px] rounded-full bg-yellow/15 blur-3xl" />
+            <div className="container-site relative">
+              <SectionHeader
+                light
+                eyebrow="From the Archive"
+                title="Earlier reads."
+                intro="Catch up on the pieces that came before."
+                className="mb-8"
+              />
+              <div className="divide-y divide-white/10">
+                {archivePosts.map((post, i) => (
+                  <ListRow key={post.slug} post={post} variant={i + 1} />
                 ))}
               </div>
             </div>
