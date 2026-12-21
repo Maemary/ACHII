@@ -5,6 +5,7 @@ import ImageBand from "@/app/components/ImageBand";
 import Image from "next/image";
 import SectionHeader from "@/app/components/SectionHeader";
 import Button from "@/app/components/Button";
+import CourseFeature from "@/app/components/CourseFeature";
 import WebinarSlide from "../components/webinarSlide";
 import TestimonialsCarousel from "@/app/components/TestimonialsCarousel";
 import SpeakersCarousel from "@/app/components/SpeakersCarousel";
@@ -48,7 +49,7 @@ export default function TrainingPage() {
   subtitle="Webinars, specialized workshops, and evidence-based training — designed by African clinicians, for African clinicians."
   imageContent={<WebinarSlide />}
   imageAlt="An ACHII facilitator addressing students at a school outreach"
-  card={{ title: "Next Webinar", sub: "Details coming soon" }}
+  card={{ title: "Free 4-Week Course", sub: "Apply by 1 January 2027" }}
   stat={{ value: "12", label: "Past webinars · free recordings" }}
   sideContent={
     <div>
@@ -69,20 +70,11 @@ export default function TrainingPage() {
         
       </div>
 
-      {/* Upcoming webinars — placeholder until the next session is announced */}
+      {/* Current course, open for applications */}
       <div data-nav-theme="light">
-        <section className="bg-white py-20 lg:py-[120px]">
+        <section id="course" className="bg-white py-20 lg:py-[120px]">
           <div className="container-site">
-            <div className="rounded-3xl bg-primary-dark p-9 lg:p-14">
-              <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-yellow mb-4">Upcoming Webinars</p>
-              <h2 className="font-header font-semibold text-white text-2xl lg:text-[32px] leading-tight tracking-[-0.01em] mb-4">
-                New sessions coming soon.
-              </h2>
-              <p className="font-body text-white/70 text-base leading-[1.75] mb-8">
-                Details for our upcoming webinars will be shared here once they&apos;re confirmed. In the meantime, catch up on past sessions below, or join as an ally to hear about the next one first.
-              </p>
-              <Button href="/get-involved" variant="yellow">Join as an Ally</Button>
-            </div>
+            <CourseFeature />
           </div>
         </section>
       </div>

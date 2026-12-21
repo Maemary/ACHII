@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Button from "@/app/components/Button";
+import CourseFeature from "@/app/components/CourseFeature";
 
 
 
@@ -49,23 +49,8 @@ export default function HomeInsights() {
         </div>
 
         <div className="grid lg:grid-cols-3 gap-6">
-          {/* Upcoming webinars — placeholder until the next session is announced */}
-          <div className="flex flex-col justify-center lg:col-span-2 rounded-3xl overflow-hidden bg-primary-base p-8 lg:p-10 min-h-[320px]">
-            <p className="font-body font-semibold text-[11px] tracking-[0.14em] uppercase text-yellow mb-5">
-              Upcoming Webinars
-            </p>
-            <h3 className="font-header font-semibold text-white text-2xl lg:text-[32px] leading-tight tracking-[-0.01em] mb-3">
-              New sessions coming soon.
-            </h3>
-            <p className="font-body text-white/70 text-base mb-8 max-w-xl">
-              Details for our upcoming webinars will be shared here once they&apos;re confirmed. Until then, catch up on our latest recordings.
-            </p>
-            <div className="flex flex-wrap items-center gap-4">
-              <Button href="/training" variant="yellow">
-                Watch Past Webinars
-              </Button>
-            </div>
-          </div>
+          {/* Current course, open for applications */}
+          <CourseFeature className="lg:col-span-2" />
 
           {/* Past webinar recordings */}
           <div className="flex flex-col gap-6">
