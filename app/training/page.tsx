@@ -5,7 +5,7 @@ import ImageBand from "@/app/components/ImageBand";
 import Image from "next/image";
 import SectionHeader from "@/app/components/SectionHeader";
 import Button from "@/app/components/Button";
-import CourseFeature from "@/app/components/CourseFeature";
+import CourseFeature, { APPLY_URL } from "@/app/components/CourseFeature";
 import WebinarSlide from "../components/webinarSlide";
 import TestimonialsCarousel from "@/app/components/TestimonialsCarousel";
 import SpeakersCarousel from "@/app/components/SpeakersCarousel";
@@ -33,8 +33,10 @@ const recordings = [
 ];
 
 const modules = [
-  "Training Programs for Youths",
-  "Training Programs for Children"
+  "Week 1: Foundations of Climate-Health in Africa",
+  "Week 2: Disease Dynamics and Resilient Health Systems",
+  "Week 3: Equity, Innovation and Youth Action",
+  "Week 4: Policy, Governance and Climate-Health Leadership",
 ];
 
 export default function TrainingPage() {
@@ -135,14 +137,15 @@ export default function TrainingPage() {
               <p className="font-body text-white text-base leading-[1.75]">
                 ACHII believes that climate-health evidence and tools belong to the frontline. Our Resource Bank equips our allies, advocates, and partners with open-access assets—from policy briefs to visual infographics—designed to be independently shared, adapted, and scaled for community impact.
               </p>
-              <p className="font-body text-yellow text-base leading-[1.75]">Course Modules cover:</p>
+              <p className="font-body text-yellow text-base leading-[1.75]">Now open for young Africans aged 18 to 35: Climate Change and Public Health in Africa, our free 4-week online course with CHDI. The modules cover:</p>
             </div>
             <div className="flex flex-wrap gap-3 mb-9">
               {modules.map((m) => (
                 <span key={m} className="rounded-full bg-primary-lighter text-primary-base font-body text-sm px-4 py-2">{m}</span>
               ))}
             </div>
-          <p className="font-body font-semibold text-[18px] tracking-[0.14em] uppercase text-yellow mb-4">Coming Soon</p>
+            <Button href={APPLY_URL} variant="yellow" external>Apply by 1 January 2027</Button>
+            <p className="font-body text-white/75 text-sm leading-[1.7] mt-6">Training programs for children are coming soon.</p>
 
             {/* <Button href="#" variant="yellow">Browse the Curriculum</Button> */}
             </div>
@@ -168,7 +171,7 @@ export default function TrainingPage() {
             <p className="font-body text-sub text-base leading-[1.75] mb-8">
               We are building a structured Fellowship Programme — combining mentorship, cohort learning,
               fieldwork, and research credentialing — to train the next generation of African
-              climate-health practitioners. <b>Applications open later in 2026.</b>
+              climate-health practitioners. <b>Applications open later in 2027.</b>
             </p>
             <Button href="#" variant="outline-white">Register Interest</Button>
           </div>

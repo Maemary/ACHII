@@ -25,9 +25,9 @@ export default function HomeInsights() {
   return (
     <section id="insights" className="bg-white py-20 lg:py-[120px]">
       <div className="container-site">
-                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-8">
 
-        <div className="max-w-2xl mb-4 md:mb-12">
+        <div className="max-w-2xl">
           <p className="label-tag mb-4">
             ACHII Resource Bank · Access free, open-source tools and research built for African contexts
           </p>
@@ -39,7 +39,7 @@ export default function HomeInsights() {
 
           <Link
             href="/training"
-            className="inline-flex items-center gap-2 rounded-full px-6 py-3.5 font-header font-medium text-sm bg-yellow text-strong hover:bg-[#f5c01f] transition-colors"
+            className="inline-flex self-start flex-shrink-0 items-center gap-2 rounded-full px-6 py-3.5 font-header font-medium text-sm bg-yellow text-strong hover:bg-[#f5c01f] transition-colors"
           >
             Explore All Training & Webinars
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
